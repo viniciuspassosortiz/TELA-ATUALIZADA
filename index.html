@@ -1,0 +1,64 @@
+	<!DOCTYPE html>
+	<html Lang = "pt-BR">
+	<head>
+		<meta charset = "UTF-8">
+		<meta http-equiv = "X-UA-Compatible" content = "IE=edge">
+	    <meta nome = "viewport" content = "width-device-width, initial-scale-1.0">
+		<link rel = "stylesheet" href="style.css">
+		<title> Tela de login </title>
+	</head>
+	
+	
+	<body style="margin:0; height:100vh; background-image:url('fundo.jpg'); background-size:cover; background-position:center; background-repeat:no-repeat;">
+
+	<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+    </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+     new window.VLibras.Widget('https://vlibras.gov.br/app');
+   </script>
+
+				
+		<form class = "login">
+			
+			<img src="brasao.jpg" alt="Brasão" class="brasao-img">
+
+			<h3 style="font-size: 15px; color: white;">Urupês-SP</h3>
+			<br>
+			
+			<h2> Login Almoxarifado</h2>
+			<div class = "box-user">
+			<input type = "text" name = "" required>
+			<label> Usuário </label>
+			</div>
+			
+			<div class = "box-user">
+			<input type = "password" name = "" required>
+			<label> Senha </label>
+			</div>
+			
+			<div>
+				<a href = "#" class = "forget"> Esqueceu a senha </a>
+				</div>
+				
+				<div style="text-align: center;">
+				<a href = "#" class = "btn">
+				<span></span>
+				<span></span>
+				<span></span>
+				<span></span>
+				Entrar
+				</a>
+				</div>
+				</form>	
+				<footer style="text-align: center; padding: 20px; position: fixed; bottom: 0; width: 100%; font-family: sans-serif; font-size: 14px; color: white;background-color: #222;">
+    &copy; <span id="year"></span> Primeira turma - Desenvolvimento de Sistemas. Copyright Todos os direitos reservados ETEC 2026
+</footer>
+
+
+	</body>
+	</html>	
